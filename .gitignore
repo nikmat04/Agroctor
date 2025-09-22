@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual envs
+venv/
+.venv/
+env/
+ENV/
+venv*/
+
+# IDE/editor
+.vscode/
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & envs
+.env
+.env.*
+api_key.txt
+*.key
+
+# Project caches & DBs
+response_cache/
+chroma_data/
+*.sqlite3
